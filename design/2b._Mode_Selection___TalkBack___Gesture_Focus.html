@@ -1,0 +1,216 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nayan — Mode Selection (Focused)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f515e1cfe156dec7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1F1A17',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFF4EC',
+        'on-primary-container': '#1F1A17',
+        'accent-orange': '#F28C28',
+        'on-accent-orange': '#1F1A17',
+        'hero-peach': '#FFD9C2',
+        'hero-pink': '#FFC9DA',
+        'on-hero': '#1F1A17',
+        'reading-highlight': '#FFD27A',
+        'on-reading-highlight': '#1F1A17',
+        'secondary': '#5B514B',
+        'on-secondary': '#FFFFFF',
+        'surface': '#FFF4EC',
+        'surface-peach': '#FFF4EC',
+        'surface-pink': '#FFE6EE',
+        'on-surface': '#1F1A17',
+        'surface-container-low': '#FFFBF8',
+        'surface-container': '#FFFFFF',
+        'surface-container-high': '#FFF0E6',
+        'surface-container-highest': '#F1E4DC',
+        'on-surface-variant': '#5B514B',
+        'on-surface-muted': '#7A6F68',
+        'outline': '#1F1A17',
+        'outline-variant': '#F1E4DC',
+        'offline-container': '#DDF3E4',
+        'on-offline-container': '#1E6B3A',
+        'sos': '#C62828',
+        'on-sos': '#FFFFFF',
+        'sos-scrim': '#FFE1E1',
+        'on-sos-scrim': '#1F1A17',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF1CC',
+        'on-warning-container': '#8A5A00',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+        'shutter': '72px',
+        'mode-card': '120px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Fraunces"', 'sans-serif'],
+        'reading': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['96px', { lineHeight: '104px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'screen-title': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'reading-lg': ['26px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-surface-peach to-surface-pink text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-gradient-to-b from-surface-peach to-surface-pink flex flex-col justify-between p-page-margin gap-gutter-lg">
+
+    <!-- Shared Top Bar (Home) -->
+    <header class="flex items-center justify-between gap-gutter-sm">
+      <h1 class="font-title text-headline-md text-on-surface shrink-0" data-design-text-token="headline-md">Nayan</h1>
+      <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-offline-container text-on-offline-container font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">
+        Offline • On-Device
+      </span>
+      <button type="button" aria-label="Emergency SOS" class="min-h-12 px-gutter-lg rounded-full bg-sos text-on-sos font-headline text-label-lg inline-flex items-center justify-center shrink-0">
+        <span data-design-text-token="label-lg">SOS</span>
+      </button>
+    </header>
+
+    <!-- Serif Title + Three 120dp Peach-to-Pink Hero Cards (Vision Focused with 3dp #1F1A17 border) -->
+    <main class="flex-1 flex flex-col gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <h2 class="font-title text-screen-title text-on-surface text-balance" data-design-text-token="screen-title">
+          How can Nayan help you?
+        </h2>
+        <p class="font-body text-body-lg text-on-surface-variant" data-design-text-token="body-lg">
+          Choose one mode. You can change it later.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <!-- Focused Vision Hero Card -->
+        <article aria-current="true" class="min-h-mode-card rounded-xl bg-gradient-to-br from-hero-peach to-hero-pink border-2 border-outline ring-1 ring-outline shadow-sm p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col items-start gap-gutter-sm min-w-0 flex-1">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <h3 class="font-headline text-headline-md text-on-hero" data-design-text-token="headline-md">Vision</h3>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm" data-design-text-token="label-sm">Focused</span>
+              </div>
+              <p class="font-body text-body-md text-on-hero text-pretty" data-design-text-token="body-md">
+                Read medicine labels, currency and your surroundings
+              </p>
+            </div>
+            <button type="button" class="min-h-12 px-gutter-lg rounded-full bg-surface-container text-on-surface font-headline text-label-lg inline-flex items-center justify-center shadow-sm">
+              <span data-design-text-token="label-lg">Start</span>
+            </button>
+          </div>
+          <svg width="72" height="72" viewBox="0 0 72 72" fill="none" aria-hidden="true" class="shrink-0">
+            <path d="M10 36C16 24 26 18 36 18C46 18 56 24 62 36C56 48 46 54 36 54C26 54 16 48 10 36Z" stroke="#1F1A17" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="36" cy="36" r="9" stroke="#1F1A17" stroke-width="1.5"></circle>
+            <circle cx="36" cy="36" r="3" fill="#1F1A17"></circle>
+          </svg>
+        </article>
+
+        <!-- Face Control Hero Card -->
+        <article class="min-h-mode-card rounded-xl bg-gradient-to-br from-hero-peach to-hero-pink border border-outline-variant shadow-sm p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col items-start gap-gutter-sm min-w-0 flex-1">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-md text-on-hero" data-design-text-token="headline-md">Face Control</h3>
+              <p class="font-body text-body-md text-on-hero text-pretty" data-design-text-token="body-md">
+                Speak and call for help using face gestures
+              </p>
+            </div>
+            <button type="button" class="min-h-12 px-gutter-lg rounded-full bg-surface-container text-on-surface font-headline text-label-lg inline-flex items-center justify-center shadow-sm">
+              <span data-design-text-token="label-lg">Start</span>
+            </button>
+          </div>
+          <svg width="72" height="72" viewBox="0 0 72 72" fill="none" aria-hidden="true" class="shrink-0">
+            <ellipse cx="36" cy="36" rx="20" ry="25" stroke="#1F1A17" stroke-width="1.5"></ellipse>
+            <path d="M25 28C27 26 30 26 32 28" stroke="#1F1A17" stroke-width="1.5" stroke-linecap="round"></path>
+            <path d="M40 28C42 26 45 26 47 28" stroke="#1F1A17" stroke-width="1.5" stroke-linecap="round"></path>
+            <circle cx="28.5" cy="34" r="2" fill="#1F1A17"></circle>
+            <circle cx="43.5" cy="34" r="2" fill="#1F1A17"></circle>
+            <path d="M29 46C32 50 40 50 43 46" stroke="#1F1A17" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+        </article>
+
+        <!-- Memory Hero Card -->
+        <article class="min-h-mode-card rounded-xl bg-gradient-to-br from-hero-peach to-hero-pink border border-outline-variant shadow-sm p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col items-start gap-gutter-sm min-w-0 flex-1">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-md text-on-hero" data-design-text-token="headline-md">Memory</h3>
+              <p class="font-body text-body-md text-on-hero text-pretty" data-design-text-token="body-md">
+                Recognise items and hear your saved reminders
+              </p>
+            </div>
+            <button type="button" class="min-h-12 px-gutter-lg rounded-full bg-surface-container text-on-surface font-headline text-label-lg inline-flex items-center justify-center shadow-sm">
+              <span data-design-text-token="label-lg">Start</span>
+            </button>
+          </div>
+          <svg width="72" height="72" viewBox="0 0 72 72" fill="none" aria-hidden="true" class="shrink-0">
+            <circle cx="36" cy="36" r="22" stroke="#1F1A17" stroke-width="1.5"></circle>
+            <path d="M36 22V36L45 42" stroke="#1F1A17" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="36" cy="36" r="2.5" fill="#1F1A17"></circle>
+          </svg>
+        </article>
+      </div>
+    </main>
+
+    <!-- Bottom Caregiver Notes Text Link -->
+    <footer class="flex justify-center">
+      <button type="button" class="min-h-12 px-gutter-lg text-on-surface font-headline text-label-lg underline underline-offset-4 inline-flex items-center justify-center">
+        <span data-design-text-token="label-lg">Set up caregiver notes</span>
+      </button>
+    </footer>
+
+  </div>
+
+
+</body></html>

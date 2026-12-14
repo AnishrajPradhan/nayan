@@ -1,0 +1,6 @@
+{
+  "name": "Nayan",
+  "description": "Offline on-device assistive companion for vision reading, face-gesture communication, memory item reminders, caregiver notes, and emergency SOS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

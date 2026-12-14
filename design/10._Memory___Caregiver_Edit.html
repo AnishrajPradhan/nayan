@@ -1,0 +1,220 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nayan — Caregiver Edit</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f515e1cfe156dec7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1F1A17',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFF4EC',
+        'on-primary-container': '#1F1A17',
+        'accent-orange': '#F28C28',
+        'on-accent-orange': '#1F1A17',
+        'hero-peach': '#FFD9C2',
+        'hero-pink': '#FFC9DA',
+        'on-hero': '#1F1A17',
+        'reading-highlight': '#FFD27A',
+        'on-reading-highlight': '#1F1A17',
+        'secondary': '#5B514B',
+        'on-secondary': '#FFFFFF',
+        'surface': '#FFF4EC',
+        'surface-peach': '#FFF4EC',
+        'surface-pink': '#FFE6EE',
+        'on-surface': '#1F1A17',
+        'surface-container-low': '#FFFBF8',
+        'surface-container': '#FFFFFF',
+        'surface-container-high': '#FFF0E6',
+        'surface-container-highest': '#F1E4DC',
+        'on-surface-variant': '#5B514B',
+        'on-surface-muted': '#7A6F68',
+        'outline': '#1F1A17',
+        'outline-variant': '#F1E4DC',
+        'offline-container': '#DDF3E4',
+        'on-offline-container': '#1E6B3A',
+        'sos': '#C62828',
+        'on-sos': '#FFFFFF',
+        'sos-scrim': '#FFE1E1',
+        'on-sos-scrim': '#1F1A17',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF1CC',
+        'on-warning-container': '#8A5A00',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+        'shutter': '72px',
+        'mode-card': '120px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Fraunces"', 'sans-serif'],
+        'reading': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['96px', { lineHeight: '104px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'screen-title': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'reading-lg': ['26px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-surface-peach to-surface-pink text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-gradient-to-b from-surface-peach to-surface-pink flex flex-col justify-between p-page-margin gap-gutter-md">
+
+    <!-- Shared Top Bar -->
+    <header class="flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-xs">
+        <button type="button" aria-label="Change mode" class="inline-flex items-center gap-gutter-xs min-h-12 shrink-0">
+          <span class="w-12 h-12 rounded-full bg-surface-container border border-outline-variant text-on-surface inline-flex items-center justify-center shrink-0 shadow-sm">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+          </span>
+          <span class="font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">Change mode</span>
+        </button>
+        <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-offline-container text-on-offline-container font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">
+          Offline • On-Device
+        </span>
+        <button type="button" aria-label="Emergency SOS" class="min-h-12 px-gutter-md rounded-full bg-sos text-on-sos font-headline text-label-lg inline-flex items-center justify-center shrink-0">
+          <span data-design-text-token="label-lg">SOS</span>
+        </button>
+      </div>
+
+      <!-- Serif Title + Circular + Add Item Button -->
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <h1 class="font-title text-screen-title text-on-surface" data-design-text-token="screen-title">Saved items</h1>
+        <button type="button" aria-label="Add item" class="min-h-12 px-gutter-md rounded-full bg-surface-container border border-outline-variant shadow-sm text-on-surface font-headline text-label-lg inline-flex items-center gap-gutter-xs shrink-0">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg">Add item</span>
+        </button>
+      </div>
+
+      <!-- Items / Activity Underline Tabs -->
+      <div class="flex items-center gap-gutter-lg border-b border-outline-variant">
+        <button type="button" class="pb-gutter-sm border-b-2 border-primary font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">Items</button>
+        <button type="button" class="pb-gutter-sm font-headline text-label-lg text-on-surface-variant" data-design-text-token="label-lg">Activity</button>
+      </div>
+    </header>
+
+    <!-- Zone 1 & 2: Ranked-List Style White Cards + Item Note Editor Form -->
+    <main class="flex-1 flex flex-col gap-gutter-md">
+      <ul class="flex flex-col gap-gutter-sm">
+        <li class="rounded-xl bg-surface-container border-2 border-accent-orange shadow-sm px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <span class="w-10 h-10 rounded-full bg-hero-peach text-on-hero inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">medication</span>
+            </span>
+            <div class="flex flex-col min-w-0">
+              <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Blue Pill Organizer</span>
+              <span class="font-body text-body-md text-on-surface-variant truncate" data-design-text-token="body-md">Evening dose: 1 white tablet at 8:00 PM.</span>
+            </div>
+          </div>
+          <button type="button" aria-label="Edit Blue Pill Organizer" class="w-12 h-12 rounded-full text-on-surface inline-flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">edit</span>
+          </button>
+        </li>
+
+        <li class="rounded-xl bg-surface-container border border-outline-variant shadow-sm px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <span class="w-10 h-10 rounded-full bg-hero-pink text-on-hero inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">kitchen</span>
+            </span>
+            <div class="flex flex-col min-w-0">
+              <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Kitchen Cabinet</span>
+              <span class="font-body text-body-md text-on-surface-variant truncate" data-design-text-token="body-md">Top shelf: morning tea and kettle.</span>
+            </div>
+          </div>
+          <button type="button" aria-label="Edit Kitchen Cabinet" class="w-12 h-12 rounded-full text-on-surface-variant inline-flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">edit</span>
+          </button>
+        </li>
+
+        <li class="rounded-xl bg-surface-container border border-outline-variant shadow-sm px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <span class="w-10 h-10 rounded-full bg-offline-container text-on-offline-container inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">key</span>
+            </span>
+            <div class="flex flex-col min-w-0">
+              <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Front Door Keys</span>
+              <span class="font-body text-body-md text-on-surface-variant truncate" data-design-text-token="body-md">Hang on the brass hook beside the mirror.</span>
+            </div>
+          </div>
+          <button type="button" aria-label="Edit Front Door Keys" class="w-12 h-12 rounded-full text-on-surface-variant inline-flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">edit</span>
+          </button>
+        </li>
+      </ul>
+
+      <!-- Item Note Editor Form -->
+      <section aria-label="Edit Item Note" class="rounded-xl bg-surface-container border border-outline-variant shadow-sm p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="item-name" class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">ITEM NAME</label>
+          <input id="item-name" type="text" value="Blue Pill Organizer" class="min-h-12 w-full rounded-md bg-surface-container-low border border-outline-variant px-gutter-md text-body-lg text-on-surface focus:border-primary focus:ring-primary">
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="item-note" class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">NOTE TEXT</label>
+          <textarea id="item-note" rows="2" class="w-full rounded-md bg-surface-container-low border border-outline-variant p-gutter-md text-body-lg text-on-surface focus:border-primary focus:ring-primary">Evening dose: 1 white tablet after dinner at 8:00 PM.</textarea>
+        </div>
+      </section>
+    </main>
+
+    <!-- Zone 3: Save Dark Pill Button -->
+    <footer>
+      <button type="button" class="w-full min-h-14 rounded-full bg-primary text-on-primary font-headline text-label-lg inline-flex items-center justify-center">
+        <span data-design-text-token="label-lg">Save</span>
+      </button>
+    </footer>
+
+  </div>
+
+
+</body></html>
